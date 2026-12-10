@@ -28,7 +28,7 @@ add_executable(oue_engine
     engine/cpp/src/player_controller.cpp
     engine/cpp/src/ui.cpp
 )
-target_include_directories(oue_engine PRIVATE engine/cpp/include)
+target_include_directories(oue_engine PRIVATE engine/cpp/include ${raylib_SOURCE_DIR}/src)
 target_link_libraries(oue_engine PRIVATE raylib)
 
 if(MSVC)
@@ -51,7 +51,7 @@ if(BUILD_TESTING)
         engine/cpp/src/game_state.cpp
         engine/cpp/src/physics.cpp
     )
-    target_include_directories(oue_core_tests PRIVATE engine/cpp/include)
+    target_include_directories(oue_core_tests PRIVATE engine/cpp/include ${raylib_SOURCE_DIR}/src)
     target_link_libraries(oue_core_tests PRIVATE raylib)
     add_test(NAME oue_core_tests COMMAND oue_core_tests)
 endif()
