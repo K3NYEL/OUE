@@ -1,32 +1,23 @@
 #pragma once
-
 #include "raylib.h"
-
+#include <string>
+#include <vector>
 namespace oue {
-
 class Renderer {
 public:
     Renderer() = default;
-    ~Renderer();
-
     Renderer(const Renderer&) = delete;
     Renderer& operator=(const Renderer&) = delete;
-
     bool Initialize(const char* vertexShaderPath, const char* fragmentShaderPath);
-    void Apply(Model& model) const;
+    bool Apply(Model& model);
     void BeginScene(const Camera3D& camera) const;
     void EndScene() const;
     void Shutdown();
-
     [[nodiscard]] bool IsReady() const noexcept { return ready_; }
-
 private:
-    Shader lightingShader_{};
-    int lightDirectionLocation_{-1};
-    int ambientColorLocation_{-1};
-    int lightColorLocation_{-1};
-    int baseColorLocation_{-1};
+    std::string vertexPath_;
+    std::string fragmentPath_;
+    std::vector<Model*> appliedModels_;
     bool ready_{false};
 };
-
 } // namespace oue
