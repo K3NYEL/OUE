@@ -1,0 +1,14 @@
+CAZADOR DE OLEADAS - REGISTRO DE PARTIDA
+Inicio: 2026-12-09 22:38:56
+================================================================
+[+00000.0s] PARTIDA INICIADA
+[+00000.0s] OLEADA 1 INICIADA | enemigos=7
+[+00001.3s] [FPS] estado=jugando | oleada=1 | actual=24.7 | promedio=39.0 | min=1.0 | max=90.2 | enemigos=0 | proyectiles=0
+[+00004.8s] BAJA: tipo=normal | puntos=+10 | bajas=1 | puntos_totales=10
+[+00005.0s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (133 frames): obstaculos=0.40ms | oleadas_ia_colisiones=0.30ms | drones_torretas=0.00ms | proyectiles_recogibles=0.02ms | efectos=0.01ms | hud_radar=0.65ms | particulas=8 | rayos=1 | anillos=0 | recogibles=0 | torretas=0 | drones=0
+[+00006.3s] [FPS] estado=jugando | oleada=1 | actual=23.0 | promedio=25.7 | min=19.7 | max=35.2 | enemigos=3 | proyectiles=0
+[+00008.0s] BAJA: tipo=normal | puntos=+11 | bajas=2 | puntos_totales=21
+[+00009.3s] BAJA: tipo=normal | puntos=+12 | bajas=3 | puntos_totales=33
+[+00010.0s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (123 frames): obstaculos=0.23ms | oleadas_ia_colisiones=0.70ms | drones_torretas=0.00ms | proyectiles_recogibles=0.02ms | efectos=0.03ms | hud_radar=0.61ms | particulas=0 | rayos=0 | anillos=0 | recogibles=0 | torretas=0 | drones=0
+[+00011.4s] [FPS] estado=jugando | oleada=1 | actual=25.1 | promedio=25.3 | min=17.5 | max=33.6 | enemigos=4 | proyectiles=0
+[+00011.5s] PARTIDA PAUSADA

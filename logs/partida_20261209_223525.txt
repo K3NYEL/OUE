@@ -1,0 +1,30 @@
+CAZADOR DE OLEADAS - REGISTRO DE PARTIDA
+Inicio: 2026-12-09 22:35:25
+================================================================
+[+00000.0s] PARTIDA INICIADA
+[+00000.0s] OLEADA 1 INICIADA | enemigos=7
+[+00000.7s] [FPS] estado=jugando | oleada=1 | actual=35.1 | promedio=47.2 | min=1.6 | max=102.6 | enemigos=0 | proyectiles=0
+[+00005.0s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (131 frames): obstaculos=0.43ms | oleadas_ia_colisiones=0.38ms | drones_torretas=0.00ms | proyectiles_recogibles=0.02ms | efectos=0.01ms | hud_radar=0.60ms | particulas=6 | rayos=0 | anillos=0 | recogibles=0 | torretas=0 | drones=0
+[+00005.7s] [FPS] estado=jugando | oleada=1 | actual=29.7 | promedio=26.1 | min=17.8 | max=35.9 | enemigos=3 | proyectiles=0
+[+00007.4s] BAJA: tipo=normal | puntos=+10 | bajas=1 | puntos_totales=10
+[+00007.9s] BAJA: tipo=normal | puntos=+11 | bajas=2 | puntos_totales=21
+[+00009.8s] PARTIDA PAUSADA
+[+00010.7s] [FPS] estado=pausa | oleada=1 | actual=28.8 | promedio=25.1 | min=3.8 | max=36.6 | enemigos=4 | proyectiles=0
+[+00010.8s] PARTIDA REANUDADA
+[+00011.1s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (120 frames): obstaculos=0.15ms | oleadas_ia_colisiones=1.02ms | drones_torretas=0.07ms | proyectiles_recogibles=0.02ms | efectos=0.04ms | hud_radar=0.74ms | particulas=0 | rayos=0 | anillos=0 | recogibles=0 | torretas=1 | drones=0
+[+00011.1s] BAJA: tipo=normal | puntos=+12 | bajas=3 | puntos_totales=33
+[+00011.3s] PARTIDA PAUSADA
+[+00015.8s] [FPS] estado=pausa | oleada=1 | actual=34.1 | promedio=33.8 | min=14.1 | max=37.3 | enemigos=3 | proyectiles=0
+[+00020.8s] PARTIDA REANUDADA
+[+00020.8s] [FPS] estado=jugando | oleada=1 | actual=15.9 | promedio=34.4 | min=15.9 | max=37.7 | enemigos=3 | proyectiles=0
+[+00021.1s] PARTIDA PAUSADA
+[+00022.6s] PARTIDA REANUDADA
+[+00023.6s] BAJA: tipo=normal | puntos=+13 | bajas=4 | puntos_totales=46
+[+00024.4s] PARTIDA PAUSADA
+[+00025.9s] [FPS] estado=pausa | oleada=1 | actual=36.5 | promedio=30.2 | min=13.1 | max=43.9 | enemigos=3 | proyectiles=0
+[+00027.0s] PARTIDA REANUDADA
+[+00027.7s] BAJA: tipo=normal | puntos=+14 | bajas=5 | puntos_totales=60
+[+00028.6s] PARTIDA PAUSADA
+[+00029.7s] PARTIDA REANUDADA
+[+00030.2s] PARTIDA PAUSADA
+[+00030.9s] [FPS] estado=pausa | oleada=1 | actual=36.9 | promedio=30.8 | min=13.8 | max=39.2 | enemigos=2 | proyectiles=0

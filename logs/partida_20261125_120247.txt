@@ -1,0 +1,6 @@
+CAZADOR DE OLEADAS - REGISTRO DE PARTIDA
+Inicio: 2026-11-25 12:02:47
+================================================================
+[+00000.0s] PARTIDA INICIADA
+[+00000.0s] OLEADA 1 INICIADA | enemigos=7
+[+00000.9s] PARTIDA PAUSADA

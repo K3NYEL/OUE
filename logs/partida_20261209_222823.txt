@@ -1,0 +1,163 @@
+CAZADOR DE OLEADAS - REGISTRO DE PARTIDA
+Inicio: 2026-12-09 22:28:23
+================================================================
+[+00000.0s] PARTIDA INICIADA
+[+00000.0s] OLEADA 1 INICIADA | enemigos=7
+[+00001.0s] [FPS] estado=jugando | oleada=1 | actual=34.7 | promedio=53.4 | min=8.7 | max=77.2 | enemigos=0 | proyectiles=0
+[+00005.0s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (131 frames): obstaculos=0.41ms | oleadas_ia_colisiones=0.37ms | drones_torretas=0.00ms | proyectiles_recogibles=0.02ms | efectos=0.01ms | hud_radar=0.62ms | particulas=6 | rayos=0 | anillos=0 | recogibles=0 | torretas=0 | drones=0
+[+00006.0s] [FPS] estado=jugando | oleada=1 | actual=18.3 | promedio=25.3 | min=18.3 | max=37.5 | enemigos=4 | proyectiles=0
+[+00006.7s] BAJA: tipo=normal | puntos=+10 | bajas=1 | puntos_totales=10
+[+00009.3s] BAJA: tipo=normal | puntos=+11 | bajas=2 | puntos_totales=21
+[+00010.0s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (107 frames): obstaculos=0.21ms | oleadas_ia_colisiones=1.06ms | drones_torretas=0.27ms | proyectiles_recogibles=0.02ms | efectos=0.03ms | hud_radar=0.82ms | particulas=0 | rayos=0 | anillos=0 | recogibles=0 | torretas=1 | drones=0
+[+00010.3s] BAJA: tipo=normal | puntos=+12 | bajas=3 | puntos_totales=33
+[+00010.9s] BAJA: tipo=normal | puntos=+13 | bajas=4 | puntos_totales=46
+[+00011.0s] [FPS] estado=jugando | oleada=1 | actual=20.8 | promedio=20.6 | min=3.5 | max=31.2 | enemigos=3 | proyectiles=0
+[+00012.5s] BAJA: tipo=normal | puntos=+14 | bajas=5 | puntos_totales=60
+[+00013.0s] BAJA: tipo=normal | puntos=+15 | bajas=6 | puntos_totales=75
+[+00014.1s] BAJA: tipo=normal | puntos=+16 | bajas=7 | puntos_totales=91
+[+00014.1s] OLEADA 1 COMPLETADA | bono=100
+[+00015.0s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (110 frames): obstaculos=0.31ms | oleadas_ia_colisiones=0.59ms | drones_torretas=0.38ms | proyectiles_recogibles=0.04ms | efectos=0.03ms | hud_radar=0.88ms | particulas=0 | rayos=0 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00016.0s] [FPS] estado=jugando | oleada=1 | actual=21.4 | promedio=22.3 | min=15.9 | max=31.5 | enemigos=0 | proyectiles=0
+[+00016.1s] RECOGIDO: dano | oleada=1
+[+00018.1s] RECOGIDO: salud | oleada=1
+[+00020.1s] [PERFIL] oleada=1 | estado=jugando | promedio por frame (120 frames): obstaculos=0.18ms | oleadas_ia_colisiones=0.01ms | drones_torretas=0.04ms | proyectiles_recogibles=0.17ms | efectos=0.01ms | hud_radar=0.75ms | particulas=0 | rayos=0 | anillos=0 | recogibles=0 | torretas=1 | drones=0
+[+00021.1s] [FPS] estado=jugando | oleada=1 | actual=23.5 | promedio=24.2 | min=17.0 | max=29.1 | enemigos=0 | proyectiles=0
+[+00022.0s] OLEADA 2 INICIADA | enemigos=10
+[+00025.1s] BAJA: tipo=normal | puntos=+10 | bajas=8 | puntos_totales=201
+[+00025.1s] [PERFIL] oleada=2 | estado=jugando | promedio por frame (129 frames): obstaculos=0.19ms | oleadas_ia_colisiones=0.20ms | drones_torretas=0.09ms | proyectiles_recogibles=0.02ms | efectos=0.01ms | hud_radar=0.64ms | particulas=0 | rayos=0 | anillos=0 | recogibles=0 | torretas=1 | drones=0
+[+00026.1s] [FPS] estado=jugando | oleada=2 | actual=25.7 | promedio=25.6 | min=17.1 | max=36.0 | enemigos=1 | proyectiles=0
+[+00026.3s] BAJA: tipo=rapido | puntos=+16 | bajas=9 | puntos_totales=217
+[+00028.6s] BAJA: tipo=normal | puntos=+12 | bajas=10 | puntos_totales=229
+[+00029.9s] BAJA: tipo=normal | puntos=+13 | bajas=11 | puntos_totales=242
+[+00030.1s] [PERFIL] oleada=2 | estado=jugando | promedio por frame (112 frames): obstaculos=0.28ms | oleadas_ia_colisiones=0.76ms | drones_torretas=0.17ms | proyectiles_recogibles=0.02ms | efectos=0.02ms | hud_radar=0.85ms | particulas=8 | rayos=1 | anillos=0 | recogibles=0 | torretas=1 | drones=0
+[+00031.1s] [FPS] estado=jugando | oleada=2 | actual=19.7 | promedio=21.9 | min=11.3 | max=29.5 | enemigos=2 | proyectiles=0
+[+00031.6s] BAJA: tipo=normal | puntos=+14 | bajas=12 | puntos_totales=256
+[+00032.4s] BAJA: tipo=normal | puntos=+15 | bajas=13 | puntos_totales=271
+[+00034.3s] BAJA: tipo=normal | puntos=+16 | bajas=14 | puntos_totales=287
+[+00035.2s] [PERFIL] oleada=2 | estado=jugando | promedio por frame (108 frames): obstaculos=0.33ms | oleadas_ia_colisiones=0.53ms | drones_torretas=0.26ms | proyectiles_recogibles=0.09ms | efectos=0.03ms | hud_radar=0.85ms | particulas=6 | rayos=1 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00036.1s] [FPS] estado=jugando | oleada=2 | actual=21.7 | promedio=21.6 | min=13.7 | max=29.4 | enemigos=2 | proyectiles=0
+[+00037.8s] BAJA: tipo=normal | puntos=+17 | bajas=15 | puntos_totales=304
+[+00038.0s] BAJA: tipo=rapido | puntos=+27 | bajas=16 | puntos_totales=331
+[+00039.1s] BAJA: tipo=normal | puntos=+19 | bajas=17 | puntos_totales=350
+[+00039.1s] OLEADA 2 COMPLETADA | bono=200
+[+00040.2s] [PERFIL] oleada=2 | estado=jugando | promedio por frame (111 frames): obstaculos=0.23ms | oleadas_ia_colisiones=0.48ms | drones_torretas=0.26ms | proyectiles_recogibles=0.17ms | efectos=0.04ms | hud_radar=0.97ms | particulas=0 | rayos=0 | anillos=0 | recogibles=5 | torretas=1 | drones=0
+[+00041.1s] [FPS] estado=jugando | oleada=2 | actual=21.0 | promedio=22.3 | min=13.7 | max=31.5 | enemigos=0 | proyectiles=0
+[+00045.2s] [PERFIL] oleada=2 | estado=jugando | promedio por frame (119 frames): obstaculos=0.19ms | oleadas_ia_colisiones=0.01ms | drones_torretas=0.04ms | proyectiles_recogibles=0.26ms | efectos=0.01ms | hud_radar=0.53ms | particulas=0 | rayos=0 | anillos=0 | recogibles=5 | torretas=1 | drones=0
+[+00046.1s] [FPS] estado=jugando | oleada=2 | actual=22.8 | promedio=23.8 | min=17.4 | max=33.8 | enemigos=0 | proyectiles=0
+[+00046.8s] RECOGIDO: municion | oleada=2
+[+00048.7s] RECOGIDO: municion | oleada=2
+[+00049.6s] OLEADA 3 INICIADA | enemigos=13
+[+00050.3s] [PERFIL] oleada=3 | estado=jugando | promedio por frame (123 frames): obstaculos=0.21ms | oleadas_ia_colisiones=0.01ms | drones_torretas=0.04ms | proyectiles_recogibles=0.42ms | efectos=0.01ms | hud_radar=0.62ms | particulas=0 | rayos=0 | anillos=0 | recogibles=3 | torretas=1 | drones=0
+[+00051.2s] [FPS] estado=jugando | oleada=3 | actual=20.7 | promedio=24.2 | min=18.7 | max=32.8 | enemigos=1 | proyectiles=0
+[+00052.9s] BAJA: tipo=normal | puntos=+10 | bajas=18 | puntos_totales=560
+[+00055.3s] [PERFIL] oleada=3 | estado=jugando | promedio por frame (113 frames): obstaculos=0.23ms | oleadas_ia_colisiones=0.47ms | drones_torretas=0.30ms | proyectiles_recogibles=0.16ms | efectos=0.02ms | hud_radar=0.73ms | particulas=0 | rayos=0 | anillos=0 | recogibles=1 | torretas=1 | drones=0
+[+00055.5s] BAJA: tipo=normal | puntos=+11 | bajas=19 | puntos_totales=571
+[+00056.1s] BAJA: tipo=normal | puntos=+12 | bajas=20 | puntos_totales=583
+[+00056.2s] [FPS] estado=jugando | oleada=3 | actual=19.8 | promedio=21.8 | min=17.0 | max=27.7 | enemigos=1 | proyectiles=0
+[+00057.4s] BAJA: tipo=normal | puntos=+13 | bajas=21 | puntos_totales=596
+[+00058.7s] BAJA: tipo=rapido | puntos=+21 | bajas=22 | puntos_totales=617
+[+00060.1s] BAJA: tipo=normal | puntos=+15 | bajas=23 | puntos_totales=632
+[+00060.3s] BAJA: tipo=rapido | puntos=+24 | bajas=24 | puntos_totales=656
+[+00060.3s] [PERFIL] oleada=3 | estado=jugando | promedio por frame (111 frames): obstaculos=0.21ms | oleadas_ia_colisiones=0.45ms | drones_torretas=0.18ms | proyectiles_recogibles=0.08ms | efectos=0.02ms | hud_radar=0.95ms | particulas=11 | rayos=0 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00061.2s] [FPS] estado=jugando | oleada=3 | actual=24.3 | promedio=22.4 | min=14.0 | max=30.3 | enemigos=1 | proyectiles=0
+[+00062.4s] BAJA: tipo=normal | puntos=+17 | bajas=25 | puntos_totales=673
+[+00064.5s] BAJA: tipo=normal | puntos=+18 | bajas=26 | puntos_totales=691
+[+00065.3s] [PERFIL] oleada=3 | estado=jugando | promedio por frame (115 frames): obstaculos=0.14ms | oleadas_ia_colisiones=0.55ms | drones_torretas=0.17ms | proyectiles_recogibles=0.11ms | efectos=0.02ms | hud_radar=0.79ms | particulas=0 | rayos=0 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00066.2s] [FPS] estado=jugando | oleada=3 | actual=26.2 | promedio=23.6 | min=15.8 | max=30.7 | enemigos=3 | proyectiles=1
+[+00066.5s] BAJA: tipo=tirador | puntos=+47 | bajas=27 | puntos_totales=738
+[+00068.1s] RECOGIDO: salud | oleada=3
+[+00068.7s] BAJA: tipo=normal | puntos=+20 | bajas=28 | puntos_totales=758
+[+00070.4s] [PERFIL] oleada=3 | estado=jugando | promedio por frame (113 frames): obstaculos=0.24ms | oleadas_ia_colisiones=0.57ms | drones_torretas=0.24ms | proyectiles_recogibles=0.29ms | efectos=0.02ms | hud_radar=0.72ms | particulas=0 | rayos=1 | anillos=0 | recogibles=1 | torretas=1 | drones=0
+[+00070.9s] BAJA: tipo=normal | puntos=+10 | bajas=29 | puntos_totales=768
+[+00071.2s] [FPS] estado=jugando | oleada=3 | actual=23.2 | promedio=21.6 | min=12.9 | max=30.5 | enemigos=1 | proyectiles=0
+[+00072.2s] BAJA: tipo=normal | puntos=+11 | bajas=30 | puntos_totales=779
+[+00072.2s] OLEADA 3 COMPLETADA | bono=300
+[+00076.3s] [FPS] estado=tienda | oleada=3 | actual=33.6 | promedio=27.0 | min=16.0 | max=41.8 | enemigos=0 | proyectiles=0
+[+00081.3s] [FPS] estado=tienda | oleada=3 | actual=37.7 | promedio=34.2 | min=6.8 | max=40.0 | enemigos=0 | proyectiles=0
+[+00081.4s] OLEADA 4 INICIADA | enemigos=16
+[+00081.9s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (120 frames): obstaculos=0.16ms | oleadas_ia_colisiones=0.12ms | drones_torretas=0.18ms | proyectiles_recogibles=0.19ms | efectos=0.04ms | hud_radar=0.75ms | particulas=0 | rayos=0 | anillos=0 | recogibles=4 | torretas=1 | drones=0
+[+00084.4s] BAJA: tipo=normal | puntos=+10 | bajas=31 | puntos_totales=1089
+[+00086.3s] [FPS] estado=jugando | oleada=4 | actual=22.5 | promedio=24.6 | min=13.5 | max=44.8 | enemigos=2 | proyectiles=0
+[+00086.9s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (124 frames): obstaculos=0.25ms | oleadas_ia_colisiones=0.53ms | drones_torretas=0.01ms | proyectiles_recogibles=0.22ms | efectos=0.02ms | hud_radar=0.66ms | particulas=0 | rayos=0 | anillos=0 | recogibles=4 | torretas=0 | drones=0
+[+00087.3s] BAJA: tipo=normal | puntos=+11 | bajas=32 | puntos_totales=1100
+[+00090.2s] BAJA: tipo=normal | puntos=+12 | bajas=33 | puntos_totales=1112
+[+00091.3s] [FPS] estado=jugando | oleada=4 | actual=37.0 | promedio=28.2 | min=16.0 | max=44.7 | enemigos=4 | proyectiles=0
+[+00091.7s] BAJA: tipo=normal | puntos=+13 | bajas=34 | puntos_totales=1125
+[+00092.0s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (146 frames): obstaculos=0.21ms | oleadas_ia_colisiones=0.83ms | drones_torretas=0.00ms | proyectiles_recogibles=0.22ms | efectos=0.03ms | hud_radar=0.63ms | particulas=11 | rayos=0 | anillos=0 | recogibles=3 | torretas=0 | drones=0
+[+00093.9s] BAJA: tipo=normal | puntos=+10 | bajas=35 | puntos_totales=1135
+[+00094.3s] BAJA: tipo=rapido | puntos=+16 | bajas=36 | puntos_totales=1151
+[+00096.0s] BAJA: tipo=rapido | puntos=+18 | bajas=37 | puntos_totales=1169
+[+00096.4s] [FPS] estado=jugando | oleada=4 | actual=15.6 | promedio=24.1 | min=14.0 | max=41.7 | enemigos=4 | proyectiles=0
+[+00097.0s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (113 frames): obstaculos=0.29ms | oleadas_ia_colisiones=1.06ms | drones_torretas=0.28ms | proyectiles_recogibles=0.19ms | efectos=0.04ms | hud_radar=0.97ms | particulas=0 | rayos=0 | anillos=0 | recogibles=3 | torretas=1 | drones=0
+[+00098.2s] BAJA: tipo=normal | puntos=+13 | bajas=38 | puntos_totales=1182
+[+00098.5s] BAJA: tipo=normal | puntos=+14 | bajas=39 | puntos_totales=1196
+[+00100.3s] BAJA: tipo=normal | puntos=+15 | bajas=40 | puntos_totales=1211
+[+00100.6s] BAJA: tipo=normal | puntos=+16 | bajas=41 | puntos_totales=1227
+[+00101.4s] [FPS] estado=jugando | oleada=4 | actual=17.3 | promedio=26.8 | min=12.1 | max=40.9 | enemigos=3 | proyectiles=0
+[+00102.0s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (132 frames): obstaculos=0.21ms | oleadas_ia_colisiones=0.99ms | drones_torretas=0.25ms | proyectiles_recogibles=0.18ms | efectos=0.03ms | hud_radar=0.88ms | particulas=0 | rayos=0 | anillos=0 | recogibles=1 | torretas=1 | drones=0
+[+00102.0s] BAJA: tipo=rapido | puntos=+25 | bajas=42 | puntos_totales=1252
+[+00103.9s] BAJA: tipo=tirador | puntos=+45 | bajas=43 | puntos_totales=1297
+[+00104.3s] BAJA: tipo=normal | puntos=+19 | bajas=44 | puntos_totales=1316
+[+00105.5s] BAJA: tipo=normal | puntos=+20 | bajas=45 | puntos_totales=1336
+[+00106.5s] [FPS] estado=jugando | oleada=4 | actual=20.0 | promedio=24.8 | min=15.0 | max=40.6 | enemigos=1 | proyectiles=0
+[+00107.0s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (126 frames): obstaculos=0.23ms | oleadas_ia_colisiones=0.58ms | drones_torretas=0.13ms | proyectiles_recogibles=0.15ms | efectos=0.02ms | hud_radar=0.76ms | particulas=0 | rayos=0 | anillos=0 | recogibles=1 | torretas=1 | drones=0
+[+00107.6s] BAJA: tipo=tirador | puntos=+52 | bajas=46 | puntos_totales=1388
+[+00107.7s] OLEADA 4 COMPLETADA | bono=400
+[+00108.5s] RECOGIDO: municion | oleada=4
+[+00111.5s] [FPS] estado=jugando | oleada=4 | actual=25.1 | promedio=21.1 | min=14.7 | max=39.4 | enemigos=0 | proyectiles=1
+[+00112.1s] [PERFIL] oleada=4 | estado=jugando | promedio por frame (109 frames): obstaculos=0.28ms | oleadas_ia_colisiones=0.05ms | drones_torretas=0.18ms | proyectiles_recogibles=0.22ms | efectos=0.02ms | hud_radar=0.92ms | particulas=0 | rayos=0 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00116.5s] [FPS] estado=tienda | oleada=4 | actual=39.6 | promedio=35.5 | min=19.7 | max=48.7 | enemigos=0 | proyectiles=0
+[+00121.5s] [FPS] estado=tienda | oleada=4 | actual=39.4 | promedio=37.3 | min=21.2 | max=42.4 | enemigos=0 | proyectiles=0
+[+00124.2s] OLEADA 5 INICIADA | enemigos=20
+[+00126.5s] [FPS] estado=jugando | oleada=5 | actual=19.6 | promedio=29.9 | min=12.4 | max=40.8 | enemigos=1 | proyectiles=0
+[+00127.4s] RECOGIDO: dano | oleada=5
+[+00128.5s] BAJA: tipo=tirador | puntos=+25 | bajas=47 | puntos_totales=1813
+[+00128.7s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (98 frames): obstaculos=0.27ms | oleadas_ia_colisiones=0.35ms | drones_torretas=0.10ms | proyectiles_recogibles=0.25ms | efectos=0.02ms | hud_radar=0.95ms | particulas=11 | rayos=0 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00131.1s] BAJA: tipo=rapido | puntos=+16 | bajas=48 | puntos_totales=1829
+[+00131.6s] [FPS] estado=jugando | oleada=5 | actual=15.4 | promedio=18.8 | min=9.0 | max=37.9 | enemigos=3 | proyectiles=0
+[+00133.2s] BAJA: tipo=normal | puntos=+12 | bajas=49 | puntos_totales=1841
+[+00133.8s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (108 frames): obstaculos=0.31ms | oleadas_ia_colisiones=0.81ms | drones_torretas=0.22ms | proyectiles_recogibles=0.14ms | efectos=0.04ms | hud_radar=1.04ms | particulas=0 | rayos=0 | anillos=0 | recogibles=3 | torretas=0 | drones=0
+[+00135.8s] BAJA: tipo=rapido | puntos=+19 | bajas=50 | puntos_totales=1860
+[+00136.6s] [FPS] estado=jugando | oleada=5 | actual=16.4 | promedio=20.2 | min=10.5 | max=37.8 | enemigos=4 | proyectiles=0
+[+00138.2s] BAJA: tipo=normal | puntos=+14 | bajas=51 | puntos_totales=1874
+[+00138.8s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (105 frames): obstaculos=0.24ms | oleadas_ia_colisiones=1.04ms | drones_torretas=0.00ms | proyectiles_recogibles=0.18ms | efectos=0.02ms | hud_radar=1.04ms | particulas=11 | rayos=0 | anillos=0 | recogibles=4 | torretas=0 | drones=0
+[+00141.3s] RECOGIDO: municion | oleada=5
+[+00141.6s] [FPS] estado=jugando | oleada=5 | actual=14.2 | promedio=19.7 | min=12.5 | max=36.0 | enemigos=7 | proyectiles=0
+[+00141.6s] RECOGIDO: municion | oleada=5
+[+00142.3s] BAJA: tipo=rapido | puntos=+15 | bajas=52 | puntos_totales=1889
+[+00142.7s] BAJA: tipo=normal | puntos=+11 | bajas=53 | puntos_totales=1900
+[+00143.8s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (82 frames): obstaculos=0.26ms | oleadas_ia_colisiones=1.57ms | drones_torretas=0.14ms | proyectiles_recogibles=0.20ms | efectos=0.05ms | hud_radar=1.20ms | particulas=0 | rayos=1 | anillos=0 | recogibles=3 | torretas=1 | drones=0
+[+00145.4s] BAJA: tipo=normal | puntos=+10 | bajas=54 | puntos_totales=1910
+[+00145.7s] BAJA: tipo=normal | puntos=+11 | bajas=55 | puntos_totales=1921
+[+00146.6s] BAJA: tipo=rapido | puntos=+18 | bajas=56 | puntos_totales=1939
+[+00146.6s] [FPS] estado=jugando | oleada=5 | actual=15.7 | promedio=15.9 | min=11.2 | max=19.2 | enemigos=5 | proyectiles=0
+[+00147.7s] BAJA: tipo=rapido | puntos=+19 | bajas=57 | puntos_totales=1958
+[+00148.2s] BAJA: tipo=normal | puntos=+14 | bajas=58 | puntos_totales=1972
+[+00148.9s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (80 frames): obstaculos=0.32ms | oleadas_ia_colisiones=1.67ms | drones_torretas=0.32ms | proyectiles_recogibles=0.17ms | efectos=0.04ms | hud_radar=1.32ms | particulas=17 | rayos=1 | anillos=0 | recogibles=3 | torretas=1 | drones=0
+[+00150.0s] BAJA: tipo=normal | puntos=+15 | bajas=59 | puntos_totales=1987
+[+00151.6s] [FPS] estado=jugando | oleada=5 | actual=16.8 | promedio=16.6 | min=10.6 | max=32.8 | enemigos=5 | proyectiles=0
+[+00152.1s] BAJA: tipo=normal | puntos=+16 | bajas=60 | puntos_totales=2003
+[+00153.4s] BAJA: tipo=normal | puntos=+17 | bajas=61 | puntos_totales=2020
+[+00153.6s] BAJA: tipo=normal | puntos=+18 | bajas=62 | puntos_totales=2038
+[+00153.9s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (90 frames): obstaculos=0.26ms | oleadas_ia_colisiones=1.35ms | drones_torretas=0.45ms | proyectiles_recogibles=0.19ms | efectos=0.05ms | hud_radar=1.32ms | particulas=8 | rayos=0 | anillos=0 | recogibles=4 | torretas=1 | drones=0
+[+00155.8s] BAJA: tipo=normal | puntos=+19 | bajas=63 | puntos_totales=2057
+[+00156.6s] [FPS] estado=jugando | oleada=5 | actual=17.1 | promedio=17.6 | min=12.0 | max=23.8 | enemigos=3 | proyectiles=3
+[+00157.6s] RECOGIDO: salud | oleada=5
+[+00158.9s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (84 frames): obstaculos=0.32ms | oleadas_ia_colisiones=0.81ms | drones_torretas=0.18ms | proyectiles_recogibles=0.63ms | efectos=0.03ms | hud_radar=1.38ms | particulas=0 | rayos=0 | anillos=0 | recogibles=2 | torretas=1 | drones=0
+[+00159.5s] BAJA: tipo=tanque | puntos=+40 | bajas=64 | puntos_totales=2097
+[+00161.0s] BAJA: tipo=normal | puntos=+10 | bajas=65 | puntos_totales=2107
+[+00161.7s] [FPS] estado=jugando | oleada=5 | actual=33.8 | promedio=21.7 | min=13.2 | max=35.7 | enemigos=1 | proyectiles=5
+[+00163.9s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (129 frames): obstaculos=0.23ms | oleadas_ia_colisiones=0.39ms | drones_torretas=0.16ms | proyectiles_recogibles=0.53ms | efectos=0.02ms | hud_radar=0.70ms | particulas=0 | rayos=1 | anillos=0 | recogibles=1 | torretas=1 | drones=0
+[+00166.7s] [FPS] estado=jugando | oleada=5 | actual=30.3 | promedio=27.8 | min=15.9 | max=36.8 | enemigos=1 | proyectiles=3
+[+00167.2s] BAJA: tipo=jefe | puntos=+300 | bajas=66 | puntos_totales=2407
+[+00167.2s] OLEADA 5 COMPLETADA | bono=500
+[+00169.0s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (129 frames): obstaculos=0.18ms | oleadas_ia_colisiones=0.21ms | drones_torretas=0.11ms | proyectiles_recogibles=0.52ms | efectos=0.03ms | hud_radar=0.68ms | particulas=0 | rayos=0 | anillos=0 | recogibles=6 | torretas=1 | drones=0
+[+00169.6s] RECOGIDO: salud | oleada=5
+[+00170.8s] RECOGIDO: salud | oleada=5
+[+00170.9s] RECOGIDO: salud | oleada=5
+[+00170.9s] RECOGIDO: municion | oleada=5
+[+00171.7s] [FPS] estado=jugando | oleada=5 | actual=19.1 | promedio=19.2 | min=9.7 | max=33.4 | enemigos=0 | proyectiles=0
+[+00173.2s] RECOGIDO: municion | oleada=5
+[+00173.6s] RECOGIDO: salud | oleada=5
+[+00174.0s] [PERFIL] oleada=5 | estado=jugando | promedio por frame (93 frames): obstaculos=0.23ms | oleadas_ia_colisiones=0.01ms | drones_torretas=0.04ms | proyectiles_recogibles=1.08ms | efectos=0.04ms | hud_radar=1.00ms | particulas=8 | rayos=0 | anillos=0 | recogibles=0 | torretas=1 | drones=0
+[+00175.0s] PARTIDA PAUSADA
