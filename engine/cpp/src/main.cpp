@@ -1,12 +1,13 @@
+#include "oue/core/game_state.hpp"
+#include "oue/core/input.hpp"
+#include "oue/gameplay/player_controller.hpp"
+#include "oue/rendering/renderer.hpp"
+#include "oue/resources/save_system.hpp"
+#include "oue/ui/ui.hpp"
+#include "oue/world/physics.hpp"
+#include "oue/world/scene.hpp"
+
 #include "raylib.h"
-#include "oue/game_state.hpp"
-#include "oue/input.hpp"
-#include "oue/physics.hpp"
-#include "oue/player_controller.hpp"
-#include "oue/renderer.hpp"
-#include "oue/save_system.hpp"
-#include "oue/scene.hpp"
-#include "oue/ui.hpp"
 
 #include <filesystem>
 

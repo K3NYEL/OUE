@@ -1,6 +1,6 @@
 # OUE Engine — Native C++
 
-Native C++ engine foundation using C++20, Raylib 5.5, CMake and GLSL 330. The original Python/Ursina implementation remains untouched as a reference during the migration.
+Native C++20 engine foundation using Raylib 5.5, CMake and GLSL 330. The original Python/Ursina implementation remains untouched as a reference during the migration.
 
 ## Build
 
@@ -11,6 +11,21 @@ ctest --test-dir build --output-on-failure
 ```
 
 Run the executable from its output directory so its adjacent `shaders/` directory is found.
+
+## Architecture
+
+The engine is organized by responsibility under `include/oue/` and `src/`:
+
+- `core/`: application-independent state and input abstractions.
+- `gameplay/`: player and gameplay controllers.
+- `rendering/`: camera-facing rendering orchestration and material shader setup.
+- `resources/`: model/audio asset loading and persistent profile data.
+- `ui/`: menus, pause overlay, HUD and UI theme.
+- `world/`: scene objects, scene traversal and collision primitives.
+- `shaders/`: GLSL programs used by the renderer.
+- `tests/`: automated core behavior tests.
+
+Headers mirror the source directory layout. Keep public interfaces in `include/oue/<module>/` and implementations in `src/<module>/`. The executable entry point stays in `src/main.cpp`.
 
 ## Modules
 

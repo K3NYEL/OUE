@@ -17,16 +17,20 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(raylib)
 
+set(OUE_ENGINE_SOURCES
+    engine/cpp/src/core/game_state.cpp
+    engine/cpp/src/gameplay/player_controller.cpp
+    engine/cpp/src/rendering/renderer.cpp
+    engine/cpp/src/resources/assets.cpp
+    engine/cpp/src/resources/save_system.cpp
+    engine/cpp/src/ui/ui.cpp
+    engine/cpp/src/world/physics.cpp
+    engine/cpp/src/world/scene.cpp
+)
+
 add_executable(oue_engine
     engine/cpp/src/main.cpp
-    engine/cpp/src/renderer.cpp
-    engine/cpp/src/scene.cpp
-    engine/cpp/src/assets.cpp
-    engine/cpp/src/save_system.cpp
-    engine/cpp/src/game_state.cpp
-    engine/cpp/src/physics.cpp
-    engine/cpp/src/player_controller.cpp
-    engine/cpp/src/ui.cpp
+    ${OUE_ENGINE_SOURCES}
 )
 target_include_directories(oue_engine PRIVATE engine/cpp/include ${raylib_SOURCE_DIR}/src)
 target_link_libraries(oue_engine PRIVATE raylib)
@@ -47,9 +51,9 @@ include(CTest)
 if(BUILD_TESTING)
     add_executable(oue_core_tests
         engine/cpp/tests/core_tests.cpp
-        engine/cpp/src/save_system.cpp
-        engine/cpp/src/game_state.cpp
-        engine/cpp/src/physics.cpp
+        engine/cpp/src/core/game_state.cpp
+        engine/cpp/src/resources/save_system.cpp
+        engine/cpp/src/world/physics.cpp
     )
     target_include_directories(oue_core_tests PRIVATE engine/cpp/include ${raylib_SOURCE_DIR}/src)
     target_link_libraries(oue_core_tests PRIVATE raylib)
