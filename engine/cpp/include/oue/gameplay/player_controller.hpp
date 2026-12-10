@@ -1,6 +1,6 @@
 #pragma once
-#include "oue/input.hpp"
-#include "oue/physics.hpp"
+#include "oue/core/input.hpp"
+#include "oue/world/physics.hpp"
 #include "raylib.h"
 namespace oue {
 class PlayerController {
