@@ -1,4 +1,4 @@
-#include "oue/assets.hpp"
+#include "oue/resources/assets.hpp"
 namespace oue {
 AssetManager::~AssetManager() { UnloadAll(); }
 Model* AssetManager::LoadModelAsset(const std::string& id, const std::string& path) {
