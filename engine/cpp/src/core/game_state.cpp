@@ -1,4 +1,4 @@
-#include "oue/game_state.hpp"
+#include "oue/core/game_state.hpp"
 #include <algorithm>
 namespace oue {
 bool GameStateController::Transition(GameState next) noexcept {
