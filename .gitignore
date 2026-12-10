@@ -1,9 +1,102 @@
+# Python / Ursina
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+.Python
 .venv/
 venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors and IDEs
 .idea/
 .vscode/
-record.txt
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# CMake / C and C++ build directories
+/build/
+/build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+Testing/
+_deps/
+.cache/
+
+# C / C++ compiler outputs
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.ilk
+*.pdb
+*.idb
+*.pch
+*.gch
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+
+# Visual Studio
+.vs/
+ipch/
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.sdf
+*.opensdf
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Runtime data, logs and local saves
 *.log
+logs/
+record.txt
+user_data/
+*.tmp
+*.temp
+*.bak
+
+# Keep source assets and project files tracked:
+# *.cpp, *.cc, *.c, *.h, *.hpp, *.inl, *.vs, *.fs, *.glsl,
+# CMakeLists.txt, CMakePresets.json, models, textures and audio are NOT ignored.
