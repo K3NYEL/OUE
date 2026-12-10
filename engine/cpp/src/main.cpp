@@ -42,13 +42,6 @@ int main() {
     player.SetPosition({0.0f, 0.0f, 7.0f});
     collision.AddStaticBox({0.0f, 1.5f, 0.0f}, {1.0f, 1.5f, 1.0f});
 
-    Camera3D setupCamera{};
-    setupCamera.position = {12.0f, 10.0f, 12.0f};
-    setupCamera.target = {0.0f, 1.0f, 0.0f};
-    setupCamera.up = {0.0f, 1.0f, 0.0f};
-    setupCamera.fovy = 55.0f;
-    setupCamera.projection = CAMERA_PERSPECTIVE;
-
     Model ground = LoadModelFromMesh(GenMeshPlane(60.0f, 60.0f, 1, 1));
     Model block = LoadModelFromMesh(GenMeshCube(2.0f, 3.0f, 2.0f));
     Model lowPoly = LoadModelFromMesh(GenMeshSphere(1.15f, 8, 6));
