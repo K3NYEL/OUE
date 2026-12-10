@@ -1,9 +1,8 @@
 #include "oue/game_state.hpp"
+#include "oue/physics.hpp"
 #include "oue/save_system.hpp"
-
 #include <cassert>
 #include <filesystem>
-
 int main() {
     oue::GameStateController state;
     assert(state.Current() == oue::GameState::MainMenu);
@@ -23,6 +22,14 @@ int main() {
     assert(!waves.IsIntermission());
     assert(waves.CurrentWave() == 2);
 
+    oue::CollisionWorld world;
+    world.AddStaticBox({0.0f, 1.0f, 0.0f}, {1.0f, 1.0f, 1.0f});
+    Vector3 feet{0.0f, 0.0f, 3.0f};
+    bool grounded = false;
+    world.MoveAabb(feet, {0.3f, 0.9f, 0.3f}, {0.0f, -0.2f, -3.0f}, grounded);
+    assert(feet.z > 1.2f);
+    assert(grounded);
+
     const auto path = std::filesystem::temp_directory_path() / "oue_core_test_profile.oue";
     std::error_code error;
     std::filesystem::remove(path, error);
@@ -31,7 +38,6 @@ int main() {
     save.SetInt("record", 12345);
     save.Set("profile", "test");
     assert(save.Save());
-
     oue::SaveSystem loaded(path);
     assert(loaded.Load());
     assert(loaded.GetInt("record", -1) == 12345);
