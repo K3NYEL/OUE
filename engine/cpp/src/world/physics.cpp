@@ -1,4 +1,4 @@
-#include "oue/physics.hpp"
+#include "oue/world/physics.hpp"
 #include <algorithm>
 namespace oue {
 void CollisionWorld::AddStaticBox(Vector3 center, Vector3 halfExtents) {
@@ -21,13 +21,10 @@ bool CollisionWorld::Overlaps(Vector3 center, Vector3 half) const {
 void CollisionWorld::MoveAabb(Vector3& feet, Vector3 half, Vector3 delta, bool& grounded) const {
     grounded = false;
     Vector3 center{feet.x, feet.y + half.y, feet.z};
-
     center.x += delta.x;
     if (Overlaps(center, half)) center.x -= delta.x;
-
     center.z += delta.z;
     if (Overlaps(center, half)) center.z -= delta.z;
-
     center.y += delta.y;
     if (center.y - half.y < 0.0f) {
         center.y = half.y;
@@ -37,7 +34,6 @@ void CollisionWorld::MoveAabb(Vector3& feet, Vector3 half, Vector3 delta, bool& 
         center.y -= delta.y;
         if (delta.y < 0.0f) grounded = true;
     }
-
     feet = {center.x, center.y - half.y, center.z};
 }
 } // namespace oue
