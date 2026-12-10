@@ -52,5 +52,6 @@ if(BUILD_TESTING)
         engine/cpp/src/physics.cpp
     )
     target_include_directories(oue_core_tests PRIVATE engine/cpp/include)
+    target_link_libraries(oue_core_tests PRIVATE raylib)
     add_test(NAME oue_core_tests COMMAND oue_core_tests)
 endif()
