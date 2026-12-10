@@ -1,8 +1,5 @@
 #include "raylib.h"
-#include "raymath.h"
 #include "oue/renderer.hpp"
-
-#include <array>
 
 namespace {
 
@@ -16,7 +13,7 @@ struct RenderObject {
     Color tint{WHITE};
 };
 
-void DrawObject(const RenderObject& object, const oue::Renderer& renderer) {
+void DrawObject(const RenderObject& object) {
     DrawModelEx(
         object.model,
         object.position,
@@ -25,7 +22,6 @@ void DrawObject(const RenderObject& object, const oue::Renderer& renderer) {
         object.scale,
         object.tint
     );
-    (void)renderer;
 }
 
 } // namespace
@@ -78,15 +74,15 @@ int main() {
         ClearBackground(Color{55, 57, 60, 255});
 
         renderer.BeginScene(camera);
-        DrawObject(ground, renderer);
-        DrawObject(block, renderer);
-        DrawObject(lowPoly, renderer);
+        DrawObject(ground);
+        DrawObject(block);
+        DrawObject(lowPoly);
         DrawGrid(30, 1.0f);
         renderer.EndScene();
 
         DrawRectangle(16, 16, 310, 68, Fade(BLACK, 0.55f));
         DrawText("OUE ENGINE // C++ RENDERER", 28, 27, 18, RAYWHITE);
-        DrawText("Global matte directional lighting", 28, 52, 14, LIGHTGRAY);
+        DrawText("Global matte flat-face lighting", 28, 52, 14, LIGHTGRAY);
         DrawFPS(GetScreenWidth() - 90, 18);
 
         EndDrawing();
