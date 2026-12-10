@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(OUEEngine VERSION 0.2.0 LANGUAGES C CXX)
+project(OUEEngine VERSION 0.3.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -24,6 +24,8 @@ add_executable(oue_engine
     engine/cpp/src/assets.cpp
     engine/cpp/src/save_system.cpp
     engine/cpp/src/game_state.cpp
+    engine/cpp/src/physics.cpp
+    engine/cpp/src/player_controller.cpp
     engine/cpp/src/ui.cpp
 )
 target_include_directories(oue_engine PRIVATE engine/cpp/include)
@@ -47,6 +49,7 @@ if(BUILD_TESTING)
         engine/cpp/tests/core_tests.cpp
         engine/cpp/src/save_system.cpp
         engine/cpp/src/game_state.cpp
+        engine/cpp/src/physics.cpp
     )
     target_include_directories(oue_core_tests PRIVATE engine/cpp/include)
     add_test(NAME oue_core_tests COMMAND oue_core_tests)
