@@ -1,6 +1,6 @@
-#include "oue/game_state.hpp"
-#include "oue/physics.hpp"
-#include "oue/save_system.hpp"
+#include "oue/core/game_state.hpp"
+#include "oue/resources/save_system.hpp"
+#include "oue/world/physics.hpp"
 #include <cassert>
 #include <filesystem>
 int main() {
