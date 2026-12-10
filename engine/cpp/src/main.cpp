@@ -1,5 +1,8 @@
 #include "raylib.h"
 #include "oue/game_state.hpp"
+#include "oue/input.hpp"
+#include "oue/physics.hpp"
+#include "oue/player_controller.hpp"
 #include "oue/renderer.hpp"
 #include "oue/save_system.hpp"
 #include "oue/scene.hpp"
@@ -26,19 +29,25 @@ int main() {
     }
 
     oue::Ui ui;
+    oue::Input input;
     oue::GameStateController state;
     oue::WaveDirector waves(20.0f);
+    oue::PlayerController player;
+    oue::CollisionWorld collision;
     oue::SaveSystem save(std::filesystem::path("user_data") / "profile.oue");
     if (!save.Load()) TraceLog(LOG_WARNING, "OUE: save file could not be read");
-    int score = save.GetInt("record", 0);
-    int health = 100;
+    const int score = save.GetInt("record", 0);
+    constexpr int health = 100;
 
-    Camera3D camera{};
-    camera.position = {12.0f, 10.0f, 12.0f};
-    camera.target = {0.0f, 1.0f, 0.0f};
-    camera.up = {0.0f, 1.0f, 0.0f};
-    camera.fovy = 55.0f;
-    camera.projection = CAMERA_PERSPECTIVE;
+    player.SetPosition({0.0f, 0.0f, 7.0f});
+    collision.AddStaticBox({0.0f, 1.5f, 0.0f}, {1.0f, 1.5f, 1.0f});
+
+    Camera3D setupCamera{};
+    setupCamera.position = {12.0f, 10.0f, 12.0f};
+    setupCamera.target = {0.0f, 1.0f, 0.0f};
+    setupCamera.up = {0.0f, 1.0f, 0.0f};
+    setupCamera.fovy = 55.0f;
+    setupCamera.projection = CAMERA_PERSPECTIVE;
 
     Model ground = LoadModelFromMesh(GenMeshPlane(60.0f, 60.0f, 1, 1));
     Model block = LoadModelFromMesh(GenMeshCube(2.0f, 3.0f, 2.0f));
@@ -76,19 +85,23 @@ int main() {
     while (!WindowShouldClose()) {
         const float deltaTime = GetFrameTime();
 
-        if (state.Current() == oue::GameState::MainMenu && IsKeyPressed(KEY_ENTER)) {
+        if (state.Current() == oue::GameState::MainMenu && input.Pressed(KEY_ENTER)) {
             waves.Start();
+            player.SetActive(true);
             state.Transition(oue::GameState::Playing);
-        } else if (state.Current() == oue::GameState::Playing && IsKeyPressed(KEY_ESCAPE)) {
+        } else if (state.Current() == oue::GameState::Playing && input.Pressed(KEY_ESCAPE)) {
+            player.SetActive(false);
             state.Transition(oue::GameState::Paused);
-        } else if (state.Current() == oue::GameState::Paused && IsKeyPressed(KEY_ESCAPE)) {
+        } else if (state.Current() == oue::GameState::Paused && input.Pressed(KEY_ESCAPE)) {
+            player.SetActive(true);
             state.Transition(oue::GameState::Playing);
-        } else if (state.Current() == oue::GameState::Paused && IsKeyPressed(KEY_Q)) {
+        } else if (state.Current() == oue::GameState::Paused && input.Pressed(KEY_Q)) {
+            player.SetActive(false);
             state.Transition(oue::GameState::MainMenu);
         }
 
         if (state.Current() == oue::GameState::Playing) {
-            UpdateCamera(&camera, CAMERA_ORBITAL);
+            player.Update(deltaTime, input, collision);
             waves.Update(deltaTime);
         }
 
@@ -98,16 +111,13 @@ int main() {
         if (state.Current() == oue::GameState::MainMenu) {
             ui.DrawMainMenu("CAZADOR DE OLEADAS", "Flat-face directional lighting / Raylib renderer");
         } else {
-            renderer.BeginScene(camera);
+            renderer.BeginScene(player.GetCamera());
             scene.Draw();
             DrawGrid(30, 1.0f);
             renderer.EndScene();
 
-            if (state.Current() == oue::GameState::Paused) {
-                ui.DrawPause();
-            } else {
-                ui.DrawHud(waves.CurrentWave(), score, health);
-            }
+            if (state.Current() == oue::GameState::Paused) ui.DrawPause();
+            else ui.DrawHud(waves.CurrentWave(), score, health);
         }
 
         DrawFPS(GetScreenWidth() - 90, 18);
@@ -117,6 +127,7 @@ int main() {
     save.SetInt("record", score);
     if (!save.Save()) TraceLog(LOG_WARNING, "OUE: save file could not be written");
 
+    player.SetActive(false);
     scene.Clear();
     UnloadModel(ground);
     UnloadModel(block);
