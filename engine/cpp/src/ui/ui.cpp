@@ -1,4 +1,4 @@
-#include "oue/ui.hpp"
+#include "oue/ui/ui.hpp"
 namespace oue {
 void Ui::DrawMainMenu(const std::string& title, const std::string& subtitle) const {
     const int width = GetScreenWidth(), height = GetScreenHeight();
